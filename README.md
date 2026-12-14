@@ -55,9 +55,9 @@ The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell 
 
 #### 1. Schematic of 6T SRAM Cell:
 
- <img width="1251" height="702" alt="WhatsApp Image 2026-11-06 at 12 07 26 PM" src="https://github.com/user-attachments/assets/e9b28591-b5d3-4e4c-bfc6-249721c7d27d" />
+<img width="1037" height="570" alt="image" src="https://github.com/user-attachments/assets/ef335336-4e1c-4c11-80a7-2fd4db7bf642" />
 
-<img width="1600" height="760" alt="WhatsApp Image 2026-11-06 at 12 08 12 PM" src="https://github.com/user-attachments/assets/1df2a17a-0e59-4181-b09e-9facc593dfb1" />
+<img width="1045" height="492" alt="image" src="https://github.com/user-attachments/assets/4442be2e-a333-4291-bf68-2d7856ec876f" />
 
 
 ## Output
